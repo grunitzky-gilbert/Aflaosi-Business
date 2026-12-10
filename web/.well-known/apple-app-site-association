@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["TEAM_ID.com.aflaosi.business"],
+      "components": [{ "/": "/products*", "comment": "Matches product links" }]
+    }]
+  }
+}

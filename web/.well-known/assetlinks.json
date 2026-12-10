@@ -1,0 +1,27 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "com.codevista.aflaosip",
+      "package_name": "com.codevista.aflaosi",
+      "sha256_cert_fingerprints": [
+        "D5:FB:D1:6F:F7:54:7C:54:6A:B6:F6:C6:3F:C8:34:9C:96:C7:E9:4E:70:87:3C:9A:02:86:53:6D:10:31:43:92"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aflaosi.pro",
+      "sha256_cert_fingerprints": [
+        "20:CF:A3:AC:02:DE:B3:1B:8C:28:9B:EF:BD:C4:8D:D7:DD:C5:2B:17:CC:B1:C4:03:E2:EF:DA:77:AB:D6:8B:7A"
+      ]
+    }
+  }
+]
