@@ -8,15 +8,15 @@ importScripts(
 );
 
 firebase.initializeApp({
-    apiKey: "AIzaSyA2TwbXwKTvAX95_argKWCMxu-jGdj3NZ0",
-    authDomain: "aflaosi.firebaseapp.com",
+    apiKey: "",
+    authDomain: "",
     databaseURL:
-        "https://aflaosi-default-rtdb.europe-west1.firebasedatabase.app",
-    projectId: "aflaosi",
-    storageBucket: "aflaosi.appspot.com",
-    messagingSenderId: "455809497036",
-    appId: "1:455809497036:web:e9f8bea265dedcc0678f69",
-    measurementId: "G-Y8ELZN19EM",
+        "",
+    projectId: "",
+    storageBucket: "",
+    messagingSenderId: "",
+    appId: "",
+    measurementId: "",
 });
 
 // Get messaging instance
